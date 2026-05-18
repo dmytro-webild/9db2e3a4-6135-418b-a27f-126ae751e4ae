@@ -226,7 +226,7 @@ export default function LandingPage() {
         {
           id: "f3",
           title: "Hur lång tid tar det?",
-          content: "Vi levererar vanligtvis en fullständig hemsida inom 2-4 veckor beroende på kraven.",
+          content: "Vi levererar vanligtvis en fullständig publicerad hemsida inom 1-3 arbetsdagar efter full betalning.",
         },
       ]}
       sideTitle="Vanliga frågor"
