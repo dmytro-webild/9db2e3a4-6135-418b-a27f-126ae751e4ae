@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "#about",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/office-desk-with-computer-digital-tablet-mobile-phone_1252-898.jpg"
+      imageSrc="https://img.b2bpic.net/premium-photo/laptop-screen-solar-panel-business-strategy-empty-office-building-startup-company-workplace-financial-growth-computer-desk-pc-online-website-information-ui-data-internet_590464-157382.jpg?id=43063384"
       mediaAnimation="slide-up"
     />
   </div>
@@ -83,7 +83,7 @@ export default function LandingPage() {
       description="Lindkvist Services specialiserar sig på att bygga skräddarsydda, snabba och säljande hemsidor för företag i Sverige. Med bas i Karlshamn förstår vi behoven hos lokala verksamheter."
       subdescription="Vår filosofi bygger på transparens och kvalitet. Därför erbjuder vi alltid en gratis demo – du ser resultatet innan du betalar."
       icon={Briefcase}
-      imageSrc="http://img.b2bpic.net/free-photo/design-html-web-design-template-concept_53876-133658.jpg"
+      imageSrc="https://img.b2bpic.net/free-photo/businessman-working-laptop_1098-21110.jpg?id=6766229"
       mediaAnimation="slide-up"
     />
   </div>
