@@ -263,7 +263,7 @@ export default function LandingPage() {
         placeholder: "Beskriv vad du vill ha hjälp med",
         rows: 4,
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/view-luxurious-hotel-interior-space_23-2150683471.jpg"
+      imageSrc="https://img.b2bpic.net/free-photo/successful-business-peolple-handshaking-after-good-deal_1421-35.jpg?id=1211530"
     />
   </div>
 
