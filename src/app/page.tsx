@@ -96,17 +96,17 @@ export default function LandingPage() {
         {
           title: "Gratis demo",
           description: "Vi visar ett utkast på din nya hemsida helt gratis. Inga förpliktelser.",
-          imageSrc: "http://img.b2bpic.net/free-photo/outline-responsive-design_1134-80.jpg",
+          imageSrc: "https://img.b2bpic.net/premium-photo/business-team-working-with-new-startup-project-plan-discussion-information-financial-strategy-with-laptop-digital-tablet-modern-business-lounge_265022-76992.jpg?id=151418485",
         },
         {
           title: "Lokal förankring",
           description: "Baserade i Karlshamn, vi förstår den lokala marknaden.",
-          imageSrc: "http://img.b2bpic.net/free-photo/worldwide-shipping-delivery-express-grpahic-concept_53876-120854.jpg",
+          imageSrc: "https://img.b2bpic.net/premium-photo/stockholm-old-town-city-skyline-cityscape-sweden_255553-3801.jpg?id=31322123",
         },
         {
           title: "Modern design",
           description: "Snabba och mobilvänliga hemsidor som konverterar besökare.",
-          imageSrc: "http://img.b2bpic.net/free-photo/hotel-concierge-advertising-vote-message-speech-bubble-sign_482257-95143.jpg",
+          imageSrc: "https://img.b2bpic.net/premium-photo/big-data-analytics-visualization-technology-with-scientist-analyzing-information-business_488220-55727.jpg?id=34322050",
         },
       ]}
       title="Varför välja oss?"
@@ -154,7 +154,7 @@ export default function LandingPage() {
           id: "m3",
           icon: Clock,
           title: "Leveranstid",
-          value: "2 v",
+          value: "1-3 dagar",
         },
       ]}
       title="Resultat som räknas"
